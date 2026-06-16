@@ -63,9 +63,16 @@ void setup() {
   lives = 3;
 
   //Set up Array of Bricks
-  n = 28;
+  n = 6;
   x = new int[n];
   y = new int [n];
+  x[0] = 150;  y[0] = 100;
+x[1] = 250;  y[1] = 100;
+x[2] = 350;  y[2] = 100;
+x[3] = 450;  y[3] = 100;
+x[4] = 550;  y[4] = 100;
+x[5] = 650;  y[5] = 100;
+
 
 
 
